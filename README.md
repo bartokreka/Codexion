@@ -15,7 +15,7 @@ The program can be compiled with the **make command**, that creates output files
 
 Other make commands:
 - make re : recompiles all the files
-- make clean : delets the output files
+- make clean : deletes the output files
 - make fclean : deletes all the output files *and* the executable file
 
 Running the code should be with the following parameters:
@@ -23,7 +23,7 @@ Running the code should be with the following parameters:
 ./codexion <number_of_coders> <time_to_burnout> <time_to_compile> <time_to_debug> <time_to_refactor> <number_of_compiles_required> <dongle_cooldown> <scheduler>
 ``
 
-Example for running a succesful simulation:
+Example for running a successful simulation:
 
 ``
 ./codexion 3 10000 500 300 200 3 100 fifo
@@ -38,9 +38,9 @@ Example for running a succesful simulation:
 
 For learning and roadmap creation I used AI, to get an actionable plan of execution. The following learning curve and todo plan was followed:
 
-1. Create peoject file structure and handle argument validation
+1. Create project file structure and handle argument validation
 2. Create configuration struct and fill up based on the arguments
-3. Learn about system time concepts and decide between using relavive vs absolute timestamps in the project
+3. Learn about system time concepts and decide between using relative vs absolute timestamps in the project
 4. Create basic coder and dongle struct with their respective threads and mutexes
 5. Add the functionality of compile, debug and refactor
 6. Create basic coder lifecycle
